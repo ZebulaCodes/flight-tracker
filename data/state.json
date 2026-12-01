@@ -1,9 +1,9 @@
 {
-  "month": "2026-11",
-  "requests_this_month": 31,
+  "month": "2026-12",
+  "requests_this_month": 1,
   "lowest_price": 1269,
   "lowest_seen_utc": "2026-11-15 20:50",
   "last_price": 1269,
   "last_price_level": null,
-  "last_checked_utc": "2026-11-30 11:32"
+  "last_checked_utc": "2026-12-01 04:46"
 }
